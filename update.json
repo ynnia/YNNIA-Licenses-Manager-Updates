@@ -1,8 +1,8 @@
 {
- "version": "1.0",
- "code": 1,
- "file": "YNNIA-Licenses-Manager-1.0.apk",
- "size": 173555,
- "sha256": "9a38a137a5bb370761d8c9cc68d207ef4a45cb9bc1f5087450ac9e1fa270ee2d",
- "notes": "النسخة الأولى: أكواد من 16 خانة، كود واحد لجهاز واحد، واختيار التطبيق."
+ "version": "1.1",
+ "code": 2,
+ "file": "YNNIA-Licenses-Manager-1.1.apk",
+ "size": 177720,
+ "sha256": "da213f434a8108dacf846c1292d4f59560db81e6a5cec5b7d5e174993d878aa6",
+ "notes": "تصميم واحد للتليفون والكمبيوتر، ربط الكمبيوتر بكود من التليفون، والتغييرات بتظهر عند التنين."
 }
