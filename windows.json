@@ -1,8 +1,8 @@
 {
- "version": "1.1",
- "file": "YNNIA-Licenses-Manager-Setup-1.1.exe",
- "size": 575045,
- "sha256": "f1cfeaf09036b00656660bd68634ee91ede1328603344d31010c3aaac22f6a80",
- "notes": "أول نسخة للكمبيوتر، نفس تطبيق التليفون.",
- "sig": "CPDnG+ouUfJtLUZC4FJ6tljzeVE+sluf+DZZgUBQ5tISSwsWbZ3X+t+XVEb8ZngGhgM0BhjujKbZqPpQBLX64zZcsMJ0FHmsKy5IIHDHT0QEOOOmQBsNlhOQXXThJPkVBa3E/ZD/p5ehZrXS+qyvmrcexYkFGyj0fpFgsG37JlVimcw0DLb9GtwW2uGjMQQjUnfw/E6RmOY5W2XqaVMGJ3/3ybw2d6bqCdKIHsnSOwrgguBpydBDeUUm/N+oG4QPiBJGza6scpWEHw5KZN2TB/Yc52X2EdQYqEkmUhxfxWWdwjVtO9X/RuhAgPBhzCy6itEUIAph4I8Jl7pzKP/6TANRpKbqciLJnLxYpInC5+imfNN0lE1RlBgh4TScFWWyy+F+GpyG3EDlaIP+U4DaT/81TnQmMUbDfARDRPplDvKbDPfb41+Nz8bW1IXM2VBED2uHDlo4Ipt7Fd7RXdlHy9l/ZqAAR9TfFxXGcrYz/0LYPgcQPfPNadrQB3Jwez9T"
+ "version": "1.2",
+ "file": "YNNIA-Licenses-Manager-Setup-1.2.exe",
+ "size": 575510,
+ "sha256": "504c2834baebad25dc0722d902826df40ea7c8e404000321ce0ab916127416e2",
+ "notes": "التحديث الجديد بيظهر بكل الصفحات برقمه وشو جديده، مع نسبة التحميل، والتنصيب بيفتح لحاله.",
+ "sig": "LCUmwRFgQs6pmFESxAwlAZ7Ct5f8NfJpED2O59KvVOJNPj3b5rea5ghrLCemso5BobXU46k2BYdGX3ogbemtVQP1Ks9Kr0YLj/pXfad/gUoE+2tELzEqZBcyNJXswNrebUWC6vdaZyOLVv5E5HZJuCCw8LQ4wHNqDJZiCqAj9G4oyzgfr1yxDuWJP9M6w+WcSfkJbALfHLkAI5c6lgxH7U6mOiY4iiT0rlXT2PpNJve+YLVKhfZsyPYH4Hx7c/WH2fA/xkfoTiXn5IeyIi5dEr+3zXrd8KuqUbRtcv9XEnaaG0jpDqAKK435HAwJNbUjuVGwgkVDTml6kgevkSpTSi+LBTwIyqsML50jRi0R6wsv9V+Eo27uvZNujV9bh5DLYeb8fh0c6DQhEfnQPxbLo+/s2strl5MLUn3IOx9Isk4g9CittUKMjRjbsZSH4KGD243UC5DjVx20E6kE2GupDhiXIriqNYitYhbJv/8MB1totSsTRcZeViJAInTXhKpH"
 }
