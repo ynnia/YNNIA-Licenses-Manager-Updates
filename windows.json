@@ -1,8 +1,8 @@
 {
- "version": "1.2",
- "file": "YNNIA-Licenses-Manager-Setup-1.2.exe",
- "size": 575510,
- "sha256": "504c2834baebad25dc0722d902826df40ea7c8e404000321ce0ab916127416e2",
- "notes": "التحديث الجديد بيظهر بكل الصفحات برقمه وشو جديده، مع نسبة التحميل، والتنصيب بيفتح لحاله.",
- "sig": "LCUmwRFgQs6pmFESxAwlAZ7Ct5f8NfJpED2O59KvVOJNPj3b5rea5ghrLCemso5BobXU46k2BYdGX3ogbemtVQP1Ks9Kr0YLj/pXfad/gUoE+2tELzEqZBcyNJXswNrebUWC6vdaZyOLVv5E5HZJuCCw8LQ4wHNqDJZiCqAj9G4oyzgfr1yxDuWJP9M6w+WcSfkJbALfHLkAI5c6lgxH7U6mOiY4iiT0rlXT2PpNJve+YLVKhfZsyPYH4Hx7c/WH2fA/xkfoTiXn5IeyIi5dEr+3zXrd8KuqUbRtcv9XEnaaG0jpDqAKK435HAwJNbUjuVGwgkVDTml6kgevkSpTSi+LBTwIyqsML50jRi0R6wsv9V+Eo27uvZNujV9bh5DLYeb8fh0c6DQhEfnQPxbLo+/s2strl5MLUn3IOx9Isk4g9CittUKMjRjbsZSH4KGD243UC5DjVx20E6kE2GupDhiXIriqNYitYhbJv/8MB1totSsTRcZeViJAInTXhKpH"
+ "version": "1.3",
+ "file": "YNNIA-Licenses-Manager-Setup-1.3.exe",
+ "size": 576370,
+ "sha256": "e1a948a7dbc03beba70aa3a56fbd8b18a7b6487d407a55ccfdfb918e9368ca86",
+ "notes": "مدة اللايسنس: سنة أو سنتين أو 3 سنين، أو «أخرى» مع رقم بتختاره بالأسبوع أو الشهر أو السنة.",
+ "sig": "POrJVePLJSjvW8H+Y6rs1iVVrtSWHwVQjQXle5MsFHGhYKklg3Zr59/VxlFmjl5zSOOT7xL3hPBty0pSi4ImnCU1cJibPCyBBcoBvvdK6GG4GF256aO0ENBEznCRPGC/eiu1jA4PxILSZvqEyAOk9S6HPWH1M0hTicxUGD+i90EF1s27DWVh05oBdr0fFLL6unJnUEN8CKq1GMsAyBtkI4L0fpEgabWtkA70/2tGulc4g7lrZvM3nsJfLHywYjBSdbDUysUN0mXEnFl84qOdP52lap2r7xsQH4vJjBE/fgs1XS7DHK0p6QUofYPm6iJBi6TjaJlHt5KbPdiatJcGGekBZ9RZZaoRl/qtlDmewrF60LXKrwS9iN53uBIxX0Pgw0JZoc3l/T9zMNzj7RA4gLsohcqINjEC5NSImyvdHNbTmmNtPBjhIgbl/BUHwxQBaNYGvBSieAtQka37kjhcYPLbiKChkSqzh7K3/i+3JbHHQpPuT7uZAo1P5OAZNfSl"
 }
