@@ -1,8 +1,8 @@
 {
- "version": "1.3",
- "code": 4,
- "file": "YNNIA-Licenses-Manager-1.3.apk",
+ "version": "1.4",
+ "code": 5,
+ "file": "YNNIA-Licenses-Manager-1.4.apk",
  "size": 181816,
- "sha256": "99ac9913d42348ebac5d88f1cb663983c13df7e7d5551623ddb03237a4c22ff6",
- "notes": "مدة اللايسنس: سنة أو سنتين أو 3 سنين، أو «أخرى» مع رقم بتختاره بالأسبوع أو الشهر أو السنة."
+ "sha256": "7ce987d27ad65ad1e896dfac3eccb76af5beea0ff0cdb59fe5dc3ee05dbfea06",
+ "notes": "فيك تمحي تطبيق من الإعدادات، وترجّعه مع أكواده إذا غيّرت رأيك."
 }

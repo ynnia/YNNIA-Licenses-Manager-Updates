@@ -1,8 +1,8 @@
 {
- "version": "1.3",
- "file": "YNNIA-Licenses-Manager-Setup-1.3.exe",
- "size": 576370,
- "sha256": "e1a948a7dbc03beba70aa3a56fbd8b18a7b6487d407a55ccfdfb918e9368ca86",
- "notes": "مدة اللايسنس: سنة أو سنتين أو 3 سنين، أو «أخرى» مع رقم بتختاره بالأسبوع أو الشهر أو السنة.",
- "sig": "POrJVePLJSjvW8H+Y6rs1iVVrtSWHwVQjQXle5MsFHGhYKklg3Zr59/VxlFmjl5zSOOT7xL3hPBty0pSi4ImnCU1cJibPCyBBcoBvvdK6GG4GF256aO0ENBEznCRPGC/eiu1jA4PxILSZvqEyAOk9S6HPWH1M0hTicxUGD+i90EF1s27DWVh05oBdr0fFLL6unJnUEN8CKq1GMsAyBtkI4L0fpEgabWtkA70/2tGulc4g7lrZvM3nsJfLHywYjBSdbDUysUN0mXEnFl84qOdP52lap2r7xsQH4vJjBE/fgs1XS7DHK0p6QUofYPm6iJBi6TjaJlHt5KbPdiatJcGGekBZ9RZZaoRl/qtlDmewrF60LXKrwS9iN53uBIxX0Pgw0JZoc3l/T9zMNzj7RA4gLsohcqINjEC5NSImyvdHNbTmmNtPBjhIgbl/BUHwxQBaNYGvBSieAtQka37kjhcYPLbiKChkSqzh7K3/i+3JbHHQpPuT7uZAo1P5OAZNfSl"
+ "version": "1.4",
+ "file": "YNNIA-Licenses-Manager-Setup-1.4.exe",
+ "size": 576701,
+ "sha256": "23d515dec23233b6daf6e89af7afc2b8b0fafba45cbaff8757b9da9f810e72df",
+ "notes": "فيك تمحي تطبيق من الإعدادات، وترجّعه مع أكواده إذا غيّرت رأيك.",
+ "sig": "iUfOMCLm5BYlr5rVEpKYAZxXAa10xGh1dvC8UV5Ik+odFF4rsnRgtkntikwKGSCIo+hzWEv3Cy6eiHMgLmzfgbkB/chrPbGVzRDNEikz8SchT3awx7t1yUrnMSA8m5PTsnRoTXFDGL+Dh1NnnpeQw5G8t3SOH+hwbSBayH76SoCQ3hBPF6mJMcCAa3QuPM4PR342ilCEIx8yweqed4s/hdyWjb+9QJfzagOv6mICtKW89sC2HNTa9g98aERB95gaUovrVIJfxCk0Snm0kEz+yEp8xG0W/1wQP+eumf2yesf21VjXHpg6mIRdKYsFXg9wZk0DyUfkjY25BjQAaY2EsAIwPYdYsrbYLOENX+gjMVxOXV4VSFfM8KSRpZxEI58ibNxRjwc5P8vFOZLdI66ANggLF9/ExRB16xwjcCZxEPCDBa84gttMzBQfbYuiHl2z1aF9tHrVBMrJIFLLLTm3m0oSquHR92x1iakFpK7vZjpa05cleUGuJ/d09fTvH/wX"
 }
